@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 
-const emptyForm = { title: "", year: "", description: "", posterURL: "", rating: "3" };
+const emptyForm = { title: "", year: "", description: "", posterURL: "", trailerURL: "", rating: "3" };
 
 // Form to add a new movie. It calls onAdd with the movie, then empties itself.
 function AddMovie({ onAdd, onCancel }) {
@@ -22,6 +22,8 @@ function AddMovie({ onAdd, onCancel }) {
       year: form.year ? Number(form.year) : null,
       description: form.description.trim(),
       posterURL: form.posterURL.trim(),
+      trailerURL: form.trailerURL.trim(),
+      videoType: "Trailer",
       rating: Number(form.rating),
     });
     setForm(emptyForm);
@@ -56,6 +58,17 @@ function AddMovie({ onAdd, onCancel }) {
           type="url"
           placeholder="https://..."
           value={form.posterURL}
+          onChange={handleChange}
+        />
+      </div>
+      <div className="field full">
+        <label htmlFor="trailerURL">Trailer (embed link)</label>
+        <input
+          id="trailerURL"
+          name="trailerURL"
+          type="url"
+          placeholder="https://www.youtube.com/embed/..."
+          value={form.trailerURL}
           onChange={handleChange}
         />
       </div>

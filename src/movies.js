@@ -1,4 +1,4 @@
-// All the posters come from Wikimedia Commons and are in the public domain (see the README)
+// All the posters and videos come from Wikimedia Commons and are in the public domain (see the README)
 const movies = [
   {
     id: 1,
@@ -9,6 +9,8 @@ const movies = [
     posterURL:
       "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/The_Kid_%281921%29_poster.jpg/500px-The_Kid_%281921%29_poster.jpg",
     rating: 5,
+    trailerURL: "https://commons.wikimedia.org/wiki/File:The_Kid_scenes.ogv?embedplayer=yes",
+    videoType: "Scenes",
   },
   {
     id: 2,
@@ -19,6 +21,8 @@ const movies = [
     posterURL:
       "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Das_Cabinet_des_Dr._Caligari.JPG/500px-Das_Cabinet_des_Dr._Caligari.JPG",
     rating: 4,
+    trailerURL: "https://commons.wikimedia.org/wiki/File:The_Cabinet_of_Dr._Caligari_(1920).webm?embedplayer=yes",
+    videoType: "Full film",
   },
   {
     id: 3,
@@ -29,6 +33,8 @@ const movies = [
     posterURL:
       "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Sherlock_jr_poster.jpg/500px-Sherlock_jr_poster.jpg",
     rating: 4,
+    trailerURL: "https://commons.wikimedia.org/wiki/File:Sherlock_Jr._(1924).webm?embedplayer=yes",
+    videoType: "Full film",
   },
   {
     id: 4,
@@ -39,6 +45,8 @@ const movies = [
     posterURL:
       "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/The_General_%281926%29_-_Movie_Poster_2.png/500px-The_General_%281926%29_-_Movie_Poster_2.png",
     rating: 5,
+    trailerURL: "https://commons.wikimedia.org/wiki/File:The_General_(1926)_-_short_video_selection.ogv?embedplayer=yes",
+    videoType: "Scenes",
   },
   {
     id: 5,
@@ -49,6 +57,8 @@ const movies = [
     posterURL:
       "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/His_Girl_Friday_%281940_poster%29_crop.jpg/500px-His_Girl_Friday_%281940_poster%29_crop.jpg",
     rating: 4,
+    trailerURL: "https://commons.wikimedia.org/wiki/File:His_Girl_Friday_(1940)_by_Howard_Hawks,_trailer.webm?embedplayer=yes",
+    videoType: "Trailer",
   },
   {
     id: 6,
@@ -59,6 +69,8 @@ const movies = [
     posterURL:
       "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Charade_%281963_poster%29.jpg/500px-Charade_%281963_poster%29.jpg",
     rating: 3,
+    trailerURL: "https://commons.wikimedia.org/wiki/File:Charade_(1963).webm?embedplayer=yes",
+    videoType: "Full film",
   },
 ];
 

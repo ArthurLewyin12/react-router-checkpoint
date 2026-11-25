@@ -1,12 +1,14 @@
 import React, { useState } from "react";
+import { Link } from "react-router-dom";
 import StarRating from "./StarRating";
 
-function MovieCard({ title, year, description, posterURL, rating }) {
+function MovieCard({ id, title, year, description, posterURL, rating }) {
   // if the poster can't be loaded (wrong URL), we show the title instead
   const [posterFailed, setPosterFailed] = useState(false);
 
+  // the whole card is a link to the page of the movie
   return (
-    <article className="movie-card">
+    <Link to={`/movies/${id}`} className="movie-card">
       <div className="poster">
         {posterURL && !posterFailed ? (
           <img src={posterURL} alt={`Poster of ${title}`} loading="lazy" onError={() => setPosterFailed(true)} />
@@ -23,7 +25,7 @@ function MovieCard({ title, year, description, posterURL, rating }) {
         <StarRating rating={rating} />
         <p className="movie-description">{description}</p>
       </div>
-    </article>
+    </Link>
   );
 }
 
